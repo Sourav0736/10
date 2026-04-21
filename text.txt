@@ -1,0 +1,3 @@
+git add .
+git commit -m "Fix pytest discovery"
+git push origin main
